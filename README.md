@@ -71,4 +71,4 @@ project-folder/
 ├── images/
 │   └── transformer.png
 │
-└── info.text
+└── README.md
