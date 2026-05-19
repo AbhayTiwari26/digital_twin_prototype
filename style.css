@@ -1,0 +1,168 @@
+/* style.css */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:#020817;
+  color:white;
+}
+
+.hero{
+  display:flex;
+  min-height:100vh;
+  padding:40px;
+  gap:40px;
+  align-items:center;
+}
+
+.left img{
+  width:100%;
+  max-width:500px;
+  border-radius:20px;
+  box-shadow:0 0 40px #00bfff;
+}
+
+.right{
+  flex:1;
+}
+
+.right h1{
+  font-size:50px;
+  color:#00bfff;
+  margin-bottom:20px;
+}
+
+.right p{
+  font-size:18px;
+  margin-bottom:30px;
+  color:#cbd5e1;
+}
+
+.problem-cards{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:20px;
+}
+
+.card{
+  border:1px solid #00bfff;
+  padding:20px;
+  border-radius:15px;
+  background:rgba(255,255,255,0.05);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+  box-shadow:0 0 20px #00bfff;
+}
+
+.section{
+  padding:80px 50px;
+}
+
+.section h2{
+  text-align:center;
+  margin-bottom:40px;
+  color:#00bfff;
+  font-size:40px;
+}
+
+.sensor-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+  gap:20px;
+}
+
+.sensor-card{
+  padding:30px;
+  text-align:center;
+  border:1px solid #00bfff;
+  border-radius:15px;
+  background:#071428;
+  transition:0.3s;
+}
+
+.sensor-card:hover{
+  box-shadow:0 0 20px #00bfff;
+}
+
+.dashboard{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.dashboard-card{
+  padding:30px;
+  border-radius:15px;
+  background:#071428;
+  border:1px solid #00bfff;
+  text-align:center;
+}
+
+.dashboard-card h1{
+  margin-top:15px;
+  font-size:40px;
+  color:#00bfff;
+}
+
+canvas{
+  background:#071428;
+  padding:20px;
+  border-radius:20px;
+}
+
+.ai-box{
+  text-align:center;
+  padding:40px;
+  border:1px solid #00bfff;
+  border-radius:20px;
+  background:#071428;
+}
+
+#status{
+  font-size:30px;
+  color:#00ff99;
+}
+
+.benefits{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+  gap:20px;
+}
+
+.benefit-card{
+  padding:30px;
+  text-align:center;
+  border-radius:15px;
+  border:1px solid #00bfff;
+  background:#071428;
+}
+
+footer{
+  text-align:center;
+  padding:40px;
+  border-top:1px solid #00bfff;
+}
+
+@media(max-width:900px){
+
+  .hero{
+    flex-direction:column;
+  }
+
+  .right h1{
+    font-size:35px;
+  }
+
+  .problem-cards{
+    grid-template-columns:1fr;
+  }
+
+}
